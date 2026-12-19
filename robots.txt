@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://nambiarvillas.site/sitemap.xml

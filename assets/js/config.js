@@ -8,7 +8,7 @@ window.SS_CONFIG = {
   /* Full production address with trailing slash, e.g. "https://example.in/".
    * Empty until the domain is decided. build.py uses it for the canonical tag, Open Graph URLs,
    * sitemap.xml and the CNAME file. */
-  siteUrl: "",
+  siteUrl: "https://nambiarvillas.site/",
 
   /* Optional. Hostnames on which leads and tracking are live, e.g. ["example.in", "www.example.in"].
    * Empty = live everywhere except local files, localhost and Claude preview links. */
