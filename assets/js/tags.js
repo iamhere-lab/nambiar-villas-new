@@ -11,7 +11,11 @@
   if (!live) return;
 
   if (c.gtmId) {
+    /* gtag() and its "js" call come from the snippet supplied for this container; the gtm.start event is
+     * what Google's standard Tag Manager snippet sends before the container loads. */
+    window.gtag = window.gtag || function () { dl.push(arguments); };
     dl.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+    window.gtag("js", new Date());
     var g = document.createElement("script");
     g.async = true;
     g.src = "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(c.gtmId);

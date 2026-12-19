@@ -28,7 +28,7 @@
   leadEndpointMode: "form",
   leadSource: "Website - Nambiar Bannerghatta Villas landing page",
   thankYouUrl: "thank-you.html",
-  gtmId: "GTM-PL64RQHR",
+  gtmId: "GTM-PGCN8DX2",
   clarityId: "zkn6butf6v",
   phoneDisplay: "",
   phoneE164: "",
@@ -51,7 +51,9 @@
   var dl = (window.dataLayer = window.dataLayer || []);
   if (!live) return;
   if (c.gtmId) {
+    window.gtag = window.gtag || function () { dl.push(arguments); };
     dl.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+    window.gtag("js", new Date());
     var g = document.createElement("script");
     g.async = true;
     g.src = "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(c.gtmId);

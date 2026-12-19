@@ -24,9 +24,10 @@ window.SS_CONFIG = {
   /* Redirect here after a confirmed submission. */
   thankYouUrl: "thank-you.html",
 
-  /* Tracking: same Google Tag Manager container and Microsoft Clarity project as nambiarvillas.in.
-   * Loaded only on live hosts. Empty string switches a tag off. */
-  gtmId: "GTM-PL64RQHR",
+  /* Tracking: this site's own Google Tag Manager container (GTM-PGCN8DX2, set 19 Dec 2026; nambiarvillas.in
+   * uses GTM-PL64RQHR) and the same Microsoft Clarity project as nambiarvillas.in.
+   * Loaded on every page, on live hosts only. Empty string switches a tag off. */
+  gtmId: "GTM-PGCN8DX2",
   clarityId: "zkn6butf6v",
 
   /* Sales / channel-partner number. Call buttons stay hidden until both are set.

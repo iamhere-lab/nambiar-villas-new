@@ -40,7 +40,8 @@ Editing the HTML text or `main.js` needs no build step.
 
 - Leads POST to the same Pabbly webhook as nambiarvillas.in, with the same field names, so they land in the
   "Nambiar | Google" tab of the Buildnest Nambiar Villas lead tracker. `page_url` tells the two sites apart.
-- Same GTM container (`GTM-PL64RQHR`) and Clarity project, same dataLayer event names:
+- GTM container `GTM-PGCN8DX2` (this site's own; nambiarvillas.in uses `GTM-PL64RQHR`), loaded on all three
+  pages from `gtmId` in `assets/js/config.js`. Same Clarity project and the same dataLayer event names:
   `form_start`, `form_error`, `form_submit`, `lead_submit_success`, `lead_submit_error`, `popup_open`,
   `cta_click`, and `lead_thank_you` / `thank_you_revisit` on the thank-you page.
 - Preview links, localhost and local files never send a lead and never load tags. The form still walks through
