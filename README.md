@@ -38,7 +38,9 @@ Editing the HTML text or `main.js` needs no build step.
 
 ## Leads and tracking
 
-- Leads POST to the same Pabbly webhook as nambiarvillas.in, with the same field names, so they land in the
+- Leads POST to this site's own Pabbly webhook (workflow "Buildnest | Nambiar Villas New Site (Harbor) |
+  Website > Sheet", Buildnest folder; nambiarvillas.in has a separate one), with the same field names as
+  nambiarvillas.in, so they land in the
   "Nambiar | Google" tab of the Buildnest Nambiar Villas lead tracker. `page_url` tells the two sites apart.
 - GTM container `GTM-PGCN8DX2` (this site's own; nambiarvillas.in uses `GTM-PL64RQHR`), loaded on all three
   pages from `gtmId` in `assets/js/config.js`. Same Clarity project and the same dataLayer event names:

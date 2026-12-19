@@ -14,10 +14,12 @@ window.SS_CONFIG = {
    * Empty = live everywhere except local files, localhost and Claude preview links. */
   liveHosts: [],
 
-  /* Lead delivery: the same Pabbly webhook as nambiarvillas.in (URL-encoded POST, no CORS preflight).
-   * Leads land in the "Nambiar | Google" tab of the Buildnest Nambiar Villas lead tracker.
-   * The page_url field tells the two sites apart. */
-  leadEndpoint: "https://connect.pabbly.com/workflow/sendwebhookdata/IjU3NjcwNTZiMDYzMzA0MzQ1MjY0NTUzMTUxMzci_pc",
+  /* Lead delivery: this site's own Pabbly webhook (URL-encoded POST, no CORS preflight). It belongs to the
+   * workflow "Buildnest | Nambiar Villas New Site (Harbor) | Website > Sheet" in the Buildnest folder, set up
+   * 19 Dec 2026; nambiarvillas.in keeps its own separate workflow and webhook.
+   * Leads land in the "Nambiar | Google" tab of the Buildnest Nambiar Villas lead tracker, with the same
+   * field names as nambiarvillas.in. The page_url field tells the two sites apart. */
+  leadEndpoint: "https://connect.pabbly.com/workflow/sendwebhookdata/IjU3NjcwNTZhMDYzNTA0MzE1MjZiNTUzMTUxMzYi_pc",
   leadEndpointMode: "form",
   leadSource: "Website - Nambiar Bannerghatta Villas landing page",
 
